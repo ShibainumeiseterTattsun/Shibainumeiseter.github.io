@@ -62,14 +62,14 @@ table {
   min-width: 70%;
 }
 tr {
-  background-color: #fff;
+  background-color: #47266e;
 }
 tr:nth-child(2n) {
-  background-color: #f9f9f9;
+  background-color: #47266e;
 }
 th {
   background: var(--theme-color);
-  color: #fff;
+  color: #47266e;
 }
 th, td {
   border: solid 1px #f0f0f0;
