@@ -1,9 +1,7 @@
-/* --------------------
-        全体
--------------------- */
 
 :root {
-  --theme-color: #00a0a0;
+  --theme-color: #9966ff;
+  --text-color: #47266e;
 }
 
 * {
@@ -18,59 +16,56 @@ html, body {
 body {
   margin: 0;
   padding: 30px;
-  color: #47266e;
+  color: var(--text-color);
 }
 
-/* --------------------
-        見出し
--------------------- */
+/* 見出し */
 
 h1, h2, h3 {
   color: var(--theme-color);
   border-bottom: dashed 0.1em var(--theme-color);
 }
 
-/* --------------------
-        リンク
--------------------- */
+/* リンク */
 
 a {
   color: var(--theme-color);
   text-decoration: none;
 }
 
-/* --------------------
-        リスト
--------------------- */
+/* リスト */
 
 ul {
   list-style: none;
 }
+
 li:before {
   content: "★";
   color: var(--theme-color);
 }
 
-/* --------------------
-          表
--------------------- */
+/* 表 */
 
 table {
   border-spacing: 0;
   border-collapse: collapse;
-  border: solid 1px #9966ff;
+  border: solid 1px var(--theme-color);
   min-width: 70%;
 }
+
 tr {
-  background-color: #47266e;
+  background-color: #e6d9ff;
 }
+
 tr:nth-child(2n) {
-  background-color: #47266e;
+  background-color: #d1bfff;
 }
+
 th {
   background: var(--theme-color);
-  color: #47266e;
+  color: white;
 }
+
 th, td {
   border: solid 1px #f0f0f0;
   padding: 0.5rem;
